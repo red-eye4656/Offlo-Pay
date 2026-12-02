@@ -12077,3 +12077,54 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* OffloPay silver P brand identity */
+.navbar .offlopay-navbar-logo {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 11px !important;
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  height: 64px !important;
+  overflow: visible !important;
+  text-decoration: none !important;
+}
+
+.navbar .offlopay-navbar-logo .offlopay-logo-img {
+  display: block !important;
+  width: 46px !important;
+  height: 46px !important;
+  max-width: 46px !important;
+  max-height: 46px !important;
+  object-fit: contain !important;
+  border-radius: 11px !important;
+  mix-blend-mode: normal !important;
+}
+
+.navbar .offlopay-wordmark {
+  color: #F5F7FF !important;
+  font-size: 19px !important;
+  font-weight: 750 !important;
+  letter-spacing: -0.7px !important;
+  white-space: nowrap !important;
+}
+
+@media (max-width: 650px) {
+  .navbar .offlopay-navbar-logo {
+    gap: 8px !important;
+    height: 58px !important;
+  }
+
+  .navbar .offlopay-navbar-logo .offlopay-logo-img {
+    width: 40px !important;
+    height: 40px !important;
+    max-width: 40px !important;
+    max-height: 40px !important;
+  }
+
+  .navbar .offlopay-wordmark {
+    font-size: 16px !important;
+  }
+}
