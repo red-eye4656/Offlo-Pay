@@ -12146,13 +12146,29 @@ body {
   margin-top: 12px;
 }
 
-.launch-download-button {
+.launch-download .coming-countdown-title em {
+  background: linear-gradient(105deg, var(--accent-2), var(--accent));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.launch-download .launch-download-button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 12px;
   margin: 12px auto;
+  padding: 16px 28px;
+  color: #050B0F;
+  background: linear-gradient(105deg, var(--accent-2), var(--accent));
+  border: 1px solid transparent;
+  box-shadow: 0 10px 35px rgba(25, 230, 193, .16);
   text-decoration: none;
+}
+
+.launch-download .launch-download-button:hover {
+  box-shadow: 0 14px 40px rgba(25, 230, 193, .24);
 }
 
 .launch-download-note {
