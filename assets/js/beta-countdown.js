@@ -8,6 +8,10 @@
   const downloadSection = document.getElementById("launch-download");
 
   function launch() {
+    if (document.body.classList.contains("launch-mode")) return;
+
+    document.body.classList.add("launch-mode");
+
     heroGroups.forEach(group => {
       group.hidden = true;
     });
@@ -18,6 +22,8 @@
       });
       downloadSection.hidden = false;
     }
+
+    window.scrollTo({ top: 0, left: 0, behavior: "auto" });
   }
 
   function update() {

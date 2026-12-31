@@ -12183,3 +12183,39 @@ body {
   letter-spacing: 1px;
   margin-top: 12px;
 }
+
+
+/* OFFLOPAY-LAUNCH-LANDING-PAGE */
+body.launch-mode {
+  overflow-x: hidden !important;
+}
+
+body.launch-mode main > :not(.coming-section) {
+  display: none !important;
+}
+
+body.launch-mode main > .coming-section {
+  display: block !important;
+  min-height: calc(100vh - 70px);
+  padding: 35px 5vw 60px !important;
+}
+
+body.launch-mode .coming-box {
+  margin: 0 auto !important;
+}
+
+body.launch-mode .coming-box > [hidden],
+body.launch-mode #launch-download[hidden] {
+  display: none !important;
+}
+
+body.launch-mode #launch-download {
+  display: block !important;
+}
+
+body.launch-mode .launch-download-button {
+  position: relative;
+  z-index: 20;
+  pointer-events: auto;
+  touch-action: manipulation;
+}
