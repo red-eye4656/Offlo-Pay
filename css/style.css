@@ -12128,3 +12128,36 @@ body {
     font-size: 16px !important;
   }
 }
+
+/* OFFLOPAY MIDNIGHT LAUNCH DOWNLOAD */
+.beta-countdown-group[hidden],
+.coming-box > [hidden],
+.launch-download[hidden] {
+  display: none !important;
+}
+
+.launch-download {
+  width: 100%;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.launch-download .coming-countdown-title {
+  margin-top: 12px;
+}
+
+.launch-download-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 12px auto;
+  text-decoration: none;
+}
+
+.launch-download-note {
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-top: 12px;
+}
