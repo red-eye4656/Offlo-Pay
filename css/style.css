@@ -12219,3 +12219,49 @@ body.launch-mode .launch-download-button {
   pointer-events: auto;
   touch-action: manipulation;
 }
+
+
+/* OFFLOPAY LAUNCH INTERACTION FIX */
+html:has(body.launch-mode) {
+  scroll-behavior: auto !important;
+}
+
+body.launch-mode {
+  overflow-x: hidden !important;
+  scroll-behavior: auto !important;
+}
+
+body.launch-mode .navbar,
+body.launch-mode .mobile-menu {
+  display: none !important;
+}
+
+body.launch-mode main > .coming-section {
+  min-height: 100svh;
+  padding: 32px 5vw !important;
+  display: grid !important;
+  place-items: center;
+}
+
+body.launch-mode .coming-box,
+body.launch-mode .coming-box.reveal {
+  width: 100%;
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: none !important;
+  transition: none !important;
+}
+
+body.launch-mode #launch-download,
+body.launch-mode #launch-download * {
+  visibility: visible;
+}
+
+body.launch-mode .launch-download-button {
+  position: relative;
+  z-index: 1000;
+  display: inline-flex !important;
+  pointer-events: auto !important;
+  cursor: pointer;
+  touch-action: manipulation;
+}
